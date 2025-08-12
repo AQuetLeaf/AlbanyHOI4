@@ -1,0 +1,21 @@
+add_namespace = albania
+
+country_event = {
+	id = albania.1
+	title = albania.1t
+	desc = albania.1d
+	picture = GFX_report_event_soviet_soldiers
+	
+	is_triggered_only = yes
+		option = {
+			name = albania.1a
+			add_manpower = 150000
+			add_stability = -0.10	
+		} 
+		
+		option = {
+			name = albania.1b
+			add_manpower = 50000 
+		}
+	}
+	

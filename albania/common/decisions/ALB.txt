@@ -1,0 +1,73 @@
+albania_category = {
+
+	YUG_decisions = {
+	
+		icon = CHL_carabineros 
+		
+		allowed = {
+			tag = ALB
+			
+		}
+	
+	fire_only_once = yes
+	
+	
+	available = {
+	is_subject = no
+		controls_state = 934
+		controls_state = 44
+		controls_state = 805
+		controls_state = 970
+		controls_state = 106
+		controls_state = 803
+		controls_state = 802
+}
+	complete_effect = {
+		add_menpower = 10000
+		add_war_support = 0.2
+		add_stability = 0.1
+		custom_effect_tooltip = form_mini_makedonian_epmire_coring_states_tt
+		hidden_effect = {
+			934 = { add_core_of = ROOT }
+			44 = { add_core_of = ROOT }
+			805 = { add_core_of = ROOT }
+			970 = { add_core_of = ROOT }
+			106 = { add_core_of = ROOT }
+			803 = { add_core_of = ROOT }
+			802 = { add_core_of = ROOT }
+			}
+			}
+			
+	
+}
+
+	YUG_white_peace = {
+	
+		icon = generic_prepare_civil_war
+		
+		allowed = {
+			original_tag = ALB
+		}
+	available = {
+			controls_province = 11857
+			controls_province = 3882
+			controls_province = 6940
+			controls_province = 9821
+	}
+	visible = {
+		has_war_with = YUG
+	}
+	cost = 0
+	fire_only_once = yes
+	complete_effect = {
+		white_peace = YUG
+		white_peace = FRA
+		white_peace = ROM
+		white_peace = CZE
+		transfer_state = 802
+		transfer_state = 803
+		transfer_state = 106
+		transfer_state = 970
+		}
+	}
+}

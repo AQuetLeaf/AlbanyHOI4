@@ -1,0 +1,12 @@
+albania_category = {
+
+	icon = GFX_decision_CHL_mapuche_liberate_isthmo_amerindia
+	
+	picture = GFX_decision_cat_picture_SWI_military_readiness_decisions
+	
+	priority = 90
+	
+	allowed = {
+		original_tag = ALB
+	}
+}

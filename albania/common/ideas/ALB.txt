@@ -1,0 +1,100 @@
+ideas = {
+
+	country = {
+		 ideas1 = {
+			
+			allowed = {
+				always = yes
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			picture = tur_disorganised_armed_forces
+			
+			modifier = {
+				stability_factor = -0.5
+				political_power_cost = 0.1
+				army_speed_factor = -0.2
+				army_org_factor = -0.05
+				industrial_capacity_factory = 0.3
+			}
+			
+		}
+	}
+		country = {
+		 ideas2 = {
+			
+			allowed = {
+				always = yes
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			picture = can_wartime_prices_and_trade_board
+			
+			modifier = {
+				add_relation_modifier = {
+					target = YUG
+					target = BUL
+					target = GRE
+					modifier = 0.15
+						
+}
+	}
+			}
+			
+		}
+		country = {
+			ideas3 = {
+			
+			allowed = {
+				always = yes
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			targeted_modifier = {
+				tag = YUG
+				attack_bonus_against = 0.2
+				defense_bonus_against = 0.2
+				
+			}
+			modifier = {
+			army_speed_factor = 0.2
+			}
+
+		}
+		
+}
+
+		country = {
+			ideas4 = {
+			
+			allowed = {
+				always = yes
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+
+			modifier = {
+				winter_attrition_factor = -0.15
+			}
+
+		}
+		
+}

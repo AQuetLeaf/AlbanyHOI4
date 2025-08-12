@@ -1,0 +1,432 @@
+focus_tree = {
+	id = ALB_focus
+	
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = ALB
+		}
+	}
+	
+	focus = {
+		id = focus1
+		icon = GFX_focus_rom_abdicate
+		x = 16
+		y = 0
+		cost = 1
+		completion_reward = {
+			add_political_power = 100
+			add_ideas = ideas1
+		}
+	}
+	
+		focus = {
+		id = focus2
+		prerequisite = { focus = focus1 }
+		relative_position = focus2
+		icon = GFX_goal_generic_national_unity
+		x = 16
+		y = 1
+		cost = 2
+		completion_reward = {
+			add_stability = 0.03
+			add_political_power = 25
+			add_war_support = 0.05
+		}
+		
+	}
+			focus = {
+		id = focus3
+		prerequisite = { focus = focus2 }
+		relative_position = focus2
+		icon = GFX_focus_eng_concessions_to_the_trade_unions
+		x = 16
+		y = 2
+		cost = 1
+		completion_reward = {
+			add_stability = 0.1
+		}
+	}
+	
+		focus = {
+			id = focus4
+			prerequisite = { focus = focus3 }
+			relative_position = focus2
+			mutually_exclusive = { focus = focus5 }
+			icon = GFX_focus_generic_concessions
+			x = 15
+			y = 3
+			cost = 5
+			completion_reward = {
+				add_stability = 0.2
+		}
+	}
+	
+		focus = {
+			id = focus5
+			prerequisite = { focus = focus3 }
+			relative_position = focus2
+			icon = GFX_focus_generic_limited_social_mobilization
+			mutually_exclusive = { focus = focus4 }
+			x = 17 
+			y = 3
+			cost = 5
+			completion_reward = {
+			add_stability = -0.1 
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 6500
+					producer = GER
+
+}
+				add_tech = 428
+				country_event = {
+				id = albania.1
+				days = 0
+				}
+			division_template = {
+					name = "Albanians"
+					division_names_group = FIN_GAR_02
+					template_counter = 3
+					override_model = infantry_entity
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						infantry = { x = 1 y = 3 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+			}
+			}
+			44 = {
+		create_unit = {
+			division = "division_template = \"Albanians\" start_experience_factor = 0.6 start_equipment_factor = 1"
+			owner = ALB
+			count = 6
+					}
+			
+			
+			
+			
+			}
+			
+
+			}	
+
+		}	
+
+					focus = {
+		id = focus6
+		prerequisite = { 
+			focus = focus4
+			focus = focus5
+		}
+		relative_position = focus2
+		icon = GFX_focus_generic_industry_1
+		mutually_exclusive = { focus = focus4 }
+		x = 16
+		y = 4
+		cost = 4
+		completion_reward = {
+		add_offsite_building = { type = industrial_complex level = 2 }
+		add_extra_state_shared_building_slots = 3  
+		
+		}
+	}
+	
+	
+					focus = {
+		id = focus7
+		prerequisite = { focus = focus6 }
+		relative_position = focus2
+		icon = GFX_focus_generic_military_industry	
+		x = 15
+		y = 5
+		cost = 6
+		completion_reward = {
+			upgrade_economy_law = yes
+			add_offsite_building = { type = arms_factory level = 2 }
+		}
+	}
+	
+						focus = {
+		id = focus8
+		prerequisite = { focus = focus6 }
+		relative_position = focus2
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 17 
+		y = 5
+		cost = 6
+		completion_reward = {
+		random_owned_controlled_state = {
+				add_building_construction = {
+				type = industrial_complex
+				level = 2
+				instant_build = yes
+				increase_state_category = yes
+		}
+		}
+	}
+	}
+	#ГеноцидГЕННООООООООООООООЦИИИИИИИИИИИИДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДДД
+							focus = {
+		id = fist1
+		relative_position = focus2
+		prerequisite = { focus = focus5 }
+		icon = GFX_focus_generic_military_dictatorship
+		x = 21  
+		y = 4
+		cost = 10
+		completion_reward = {	
+			add_stability = 0.15	
+			add_political_power = 150
+			}
+		}
+		
+	
+	
+							focus = {
+		id = fist2
+		prerequisite = { focus = fist1 }
+		relative_position = focus2
+		icon = GFX_SOV_cohesion_first_ccp_2d_sov_compatibility
+		x = 20 
+		y = 6
+		cost = 5
+		completion_reward = {
+		add_manpower = 30000
+	}
+	}
+	
+							focus = {
+		id = fist3
+		prerequisite = { focus = fist1 }
+		relative_position = focus2
+		icon = 	GFX_focus_generic_mass_production
+		x = 22 
+		y = 6
+		cost = 5		
+		completion_reward = {
+			44 = {
+				create_unit = {
+					division = "division_template = \"Albanians\" start_experience_factor = 0.6 start_equipment_factor = 1"
+					owner = ALB
+					count = 3
+					}
+ 		}
+	}
+	}
+	
+	
+							focus = {
+		id = fist4
+		prerequisite = { focus = fist1 }
+		relative_position = focus2
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 21 
+		y = 5
+		cost = 5
+		completion_reward = {
+			add_building_construction = {
+				type = arms_factory
+				level = 2
+				instant_build = yes
+	}
+	}
+	}
+	
+							focus = {
+		id = fist6
+		prerequisite = { focus = fist5	}
+		relative_position = focus2
+		icon = GFX_goal_generic_demand_territory
+		x = 21 
+		y = 8
+		cost = 10
+		completion_reward = {
+			declare_war_on = {
+				target = YUG	
+				type = annex_everything
+
+}
+}
+	}	
+	
+		focus = {
+		id = fist5
+		prerequisite = { 
+		focus = fist4
+		focus = fist3
+		focus = fist2
+		}
+		icon = GFX_goal_generic_position_armies
+		x = 21
+		y = 7
+		cost = 5
+		completion_reward = {
+		add_ideas = ideas3
+		
+			}
+		}
+	
+	
+	#МирдружбажвачкаМИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРРР
+										focus = {
+		id = peace1
+		prerequisite = { focus = focus4 }
+		relative_position = focus2
+		icon = GFX_goal_generic_positive_trade_relations 
+		x = 11 
+		y = 4
+		cost = 5
+		completion_reward = {
+		add_relation_modifier = {
+			target = GRE
+			modifier = balkan_strategy_good
+		}
+		add_relation_modifier = {
+			target = YUG
+			modifier = balkan_strategy_good
+		}
+		add_relation_modifier = {
+			target = BUL
+			modifier = balkan_strategy_good
+
+
+		}
+			give_market_access = GRE
+			give_market_access = BUL
+			give_market_access = YUG 	
+		}
+		}
+		focus = {
+		id = peace2
+		prerequisite = { focus = peace1 }
+		relative_position = focus2
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 9 
+		y = 5
+		cost = 5
+		completion_reward = {
+		add_offsite_building = { type = industrial_complex level = 2}
+		}
+		}
+												focus = {
+		id = peace3
+		prerequisite = { focus = peace1 }
+		relative_position = focus2
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 13 
+		y = 5
+		cost = 5
+		completion_reward = {
+		}
+		}
+												focus = {
+		id = peace4
+		prerequisite = { focus = peace1 }
+		relative_position = focus2
+		icon = GFX_goal_generic_positive_trade_relations
+		x = 11 
+		y = 5
+		cost = 5
+		completion_reward = {
+		
+		}
+		}
+														focus = {
+		id = peace5
+		prerequisite = { focus = peace2 }
+		prerequisite = { focus = peace3 }
+		prerequisite = { focus = peace4 }
+		relative_position = focus2
+		icon = GFX_goal_generic_positive_trade_relations
+		x = 11 
+		y = 6
+		cost = 5
+		completion_reward = {
+		
+		}
+		}
+		
+		
+		#АрмияАААААААААААААААААААААААААААААААААААААААААААААААААААААРМИЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯЯ
+		focus = {
+		id = ALBArmy1
+		icon = GFX_focus_generic_military_mission
+		x = 2
+		y = 0
+		cost = 5
+		completion_reward = {
+		add_command_power = 150
+		army_experience = 50
+		}
+	}
+		focus = {
+		id = ALBArmy2
+		prerequisite = { focus = ALBArmy1 }
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 1
+		y = 1
+		cost = 10
+		completion_reward = {
+		add_tech_bonus = {
+			bonus = 1.0
+			uses = 2
+			technology = tech_mountaineers
+			technology = tech_mountaineers2
+		}
+		}
+	}
+		focus = {
+		id = ALBArmy3
+		prerequisite = { focus = ALBArmy1 }
+		icon = GFX_focus_generic_reorient_production
+		x = 3
+		y = 1
+		cost = 5
+		completion_reward = {
+			add_offsite_building = { type = arms_factory level = 3 }
+		}
+	}
+		focus = {
+		id = ALBArmy4
+		prerequisite = { focus = ALBArmy2 }
+		prerequisite = { focus = ALBArmy3 }
+		icon = GFX_focus_rom_abdicate
+		x = 2
+		y = 2
+		cost = 5
+		completion_reward = {
+			add_ideas = ideas4
+		}
+	}
+		focus = {
+		id = ALBArmy5
+		prerequisite = { focus = ALBArmy4 }
+		icon = GFX_goal_generic_construct_military
+		x = 2
+		y = 3
+		cost = 3
+		completion_reward = {
+		add_building_construction = {
+								type = bunker
+								level = 1
+								province = {
+									id = 11767
+									id = 13255
+									id = 3884
+								}
+								instant_build = yes
+							}
+		}
+	}
+	
+	
+	
